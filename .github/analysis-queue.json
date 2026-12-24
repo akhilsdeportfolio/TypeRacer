@@ -1,6 +1,6 @@
 {
   "tasks": [],
-  "lastAnalysis": "2026-12-24T16:54:26.537Z",
+  "lastAnalysis": "2026-12-24T21:42:58.057Z",
   "analyzedFiles": [
     "src/utils/index.js",
     "src/pages/TypeRacerPage.js",
@@ -150,5 +150,5 @@
     "src/data/wordLists.js",
     "src/data/index.js"
   ],
-  "lastFile": "src/__integration__/TypeRacer.integration.test.js"
+  "lastFile": "src/components/atoms/Character/Character.js"
 }

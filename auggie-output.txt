@@ -1,6 +1,2 @@
-Warning: Could not fetch tenant MCP server configurations: HTTP error: 401 Unauthorized
-Warning: Could not fetch user MCP server configurations: HTTP error: 401 Unauthorized
-
-❌ Authentication failed: HTTP error: 401 Unauthorized
-   Run 'auggie login' to authenticate first.
-   ⎿ Request ID: 5e0d7f8e-e360-4774-a277-d20cb00590aa
+Error: Failed to fetch feature flags: API call failed: 401 Unauthorized: Invalid token
+Error: Unknown option: --quiet

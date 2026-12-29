@@ -1,6 +1,6 @@
 {
   "tasks": [],
-  "lastAnalysis": "2026-12-28T17:58:33.825Z",
+  "lastAnalysis": "2026-12-29T01:27:30.065Z",
   "analyzedFiles": [
     "src/utils/index.js",
     "src/pages/TypeRacerPage.js",
@@ -150,5 +150,5 @@
     "src/data/wordLists.js",
     "src/data/index.js"
   ],
-  "lastFile": "src/components/atoms/Button/__tests__/Button.test.js"
+  "lastFile": "src/components/ErrorBoundary/index.js"
 }
